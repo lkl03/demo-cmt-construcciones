@@ -1,2 +1,7 @@
-# demo-cmt-construcciones
-Demo web para Cmt Construcciones — diseñada por eterlab.
+# Cmt Construcciones
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
